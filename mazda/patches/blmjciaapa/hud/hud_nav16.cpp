@@ -352,7 +352,7 @@ uint8_t hud_nav16_roundabout_transition_glyph(uint8_t glyph,
                                              bool distance_known,
                                              int32_t distance_meters)
 {
-    if (!distance_known || distance_meters < 0 || distance_meters > 30) {
+    if (!distance_known || distance_meters != 0) {
         return glyph;
     }
 
